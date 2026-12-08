@@ -1,0 +1,12 @@
+{
+  "deep_cave": {
+    "sounds": [
+      { "name": "unloaded:deep_cave", "volume": 1.0, "pitch": 1.0 }
+    ]
+  },
+  "e0jar_chase": {
+    "sounds": [
+      { "name": "unloaded:e0jar_chase", "volume": 1.0, "stream": true, "attenuation_distance": 128 }
+    ]
+  }
+}
